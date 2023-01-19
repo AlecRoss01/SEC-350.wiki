@@ -1,1 +1,0 @@
-This is a wiki to document the technical knowledge gained through the sec-350 course.
