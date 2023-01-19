@@ -1,1 +1,1 @@
-Welcome to the SEC-350 wiki!
+This is a wiki to document the technical knowledge gained through the sec-350 course.
