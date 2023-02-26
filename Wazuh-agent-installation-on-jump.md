@@ -1,0 +1,3 @@
+* similar to [Key Based SSH](https://github.com/AlecRoss01/SEC-350/wiki/Key-Based-SSH) you can use mgmt01 which is internet facing to pull the agent configuration files from the internet desired by wazuh onto mgmt01
+* from there scp can again by used to copy the files over to jump, in which you can run all of the agen creation commands given by the wazuh agent creator screen on the webpage.
+* after running those commands you can start the wazuh-agent daemon, and wazuh will connect as long as firewall permissions allow
